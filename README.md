@@ -1,4 +1,4 @@
-# UK-retail-health-project
+# UK retail health project
 
 End-to-end T-SQL analytics project exploring UK retail industry performance. Includes data transformation, star schema design, YoY growth calculations, moving averages, ranking analysis, and data validation using official ONS datasets.
 
